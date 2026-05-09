@@ -1,0 +1,29 @@
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  width: 800px;
+  margin: 50px auto;
+}
+
+textarea {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+button {
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+pre {
+  background: black;
+  padding: 20px;
+  margin-top: 20px;
+  overflow-x: auto;
+}
